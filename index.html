@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>Study Time Tracker</title>
+  <link rel="stylesheet" href="style.css" />
+  <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+</head>
+<body>
+  <h1>📚 Study Time Tracker (1-4-7 Rule)</h1>
+
+  <div class="card">
+    <input type="text" id="topic" placeholder="Enter topic (e.g. Arrays)" />
+    <input type="number" id="minutes" placeholder="Minutes studied" />
+    <button onclick="addStudy()">Add Study Session</button>
+  </div>
+
+  <div class="card">
+    <h2>🔔 Today's Revision Reminders</h2>
+    <ul id="reminders"></ul>
+  </div>
+ 
+  <div class="card">
+    <h2>📊 Weekly Study Time</h2>
+    <canvas id="studyChart"></canvas>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
